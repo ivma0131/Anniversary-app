@@ -224,6 +224,46 @@ function attemptUnlock() {
     const errorText = document.getElementById('welcome-error');
     const hintText = document.getElementById('welcome-hint');
 
+    // Easter Egg: Custom portal input responses
+    if (input === 'goofy') {
+        openDetailModal(
+            "🐶 Goofy's Apology Note",
+            "He wanted me to tell you he's sorry for flirting with you at Disney! I told him you're taken. 😉❤️",
+            "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110c22'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'24' fill%3D'%23ffd700'%3E🐶 Awh, Shucks! ❤️%3C%2Ftext%3E%3C%2Fsvg%3E"
+        );
+        document.getElementById('secret-key').value = '';
+        return;
+    }
+    if (input === 'yapper') {
+        openDetailModal(
+            "🗣️ Yapper Alert!",
+            "Inan is currently yapping about black pepper ketchup somewhere. Please send Cane's sauce immediately! 🐔",
+            "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110c22'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'24' fill%3D'%23ffd700'%3E🗣️ yap yap yap... 🗣️%3C%2Ftext%3E%3C%2Fsvg%3E"
+        );
+        document.getElementById('secret-key').value = '';
+        return;
+    }
+    if (input === 'mimi' || input === 'iloveyou' || input === 'i love you') {
+        openDetailModal(
+            "👑 Queen Mimi Access Granted",
+            "You found a secret entry shortcut! Welcome prettiest queen. Access granted forever! 💖✨",
+            "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110c22'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'24' fill%3D'%23ffd700'%3E👑 Hello Prettiest Queen! 👑%3C%2Ftext%3E%3C%2Fsvg%3E"
+        );
+        welcomePortal.style.transition = 'opacity 0.6s ease';
+        welcomePortal.style.opacity = '0';
+        setTimeout(() => {
+            welcomePortal.classList.remove('active');
+            mainApp.classList.add('active');
+            if (musicDeck) {
+                musicDeck.classList.remove('hidden');
+                initMusicBox();
+            }
+            initializeMainApp();
+        }, 1500);
+        document.getElementById('secret-key').value = '';
+        return;
+    }
+
     if (SECRET_CODES.includes(input)) {
         // Fade out landing
         welcomePortal.style.transition = 'opacity 0.6s ease';
@@ -488,6 +528,7 @@ function initGlobalStarfield() {
 
     const ctx = canvas.getContext('2d');
     let stars = [];
+    let clickHearts = [];
 
     const resizeStarfield = () => {
         canvas.width = window.innerWidth;
@@ -508,12 +549,31 @@ function initGlobalStarfield() {
         });
     }
 
+    // Heart Burst Easter Egg on Background click
+    window.addEventListener('click', (e) => {
+        if (e.target === canvas) {
+            for (let i = 0; i < 8; i++) {
+                clickHearts.push({
+                    x: e.clientX,
+                    y: e.clientY,
+                    size: Math.random() * 10 + 6,
+                    vx: Math.random() * 2.0 - 1.0,
+                    vy: Math.random() * -2.5 - 1.5,
+                    alpha: 1.0,
+                    decay: Math.random() * 0.02 + 0.01,
+                    color: Math.random() > 0.5 ? '#ff8fa3' : '#f3d060' // Gold and pink hearts
+                });
+            }
+        }
+    });
+
     function animate() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
         
         ctx.fillStyle = '#060414';
         ctx.fillRect(0, 0, canvas.width, canvas.height);
 
+        // Render stars
         stars.forEach(star => {
             star.phase += star.speed;
             // Cosine twinkle cycle
@@ -530,6 +590,39 @@ function initGlobalStarfield() {
                 star.x = Math.random() * canvas.width;
             }
         });
+
+        // Render and update clicking hearts
+        for (let i = clickHearts.length - 1; i >= 0; i--) {
+            const h = clickHearts[i];
+            h.x += h.vx;
+            h.y += h.vy;
+            h.alpha -= h.decay;
+
+            if (h.alpha <= 0) {
+                clickHearts.splice(i, 1);
+                continue;
+            }
+
+            ctx.save();
+            ctx.globalAlpha = h.alpha;
+            ctx.fillStyle = h.color;
+            ctx.beginPath();
+            // Draw standard canvas heart shape path
+            const d = h.size;
+            ctx.moveTo(h.x, h.y + d / 4);
+            ctx.quadraticCurveTo(h.x, h.y, h.x - d / 2, h.y);
+            ctx.quadraticCurveTo(h.x - d, h.y, h.x - d, h.y + d / 2);
+            ctx.quadraticCurveTo(h.x - d, h.y + d * 0.85, h.x - d * 0.2, h.y + d * 1.2);
+            ctx.lineTo(h.x, h.y + d * 1.4);
+            ctx.lineTo(h.x + d * 0.2, h.y + d * 1.2);
+            ctx.quadraticCurveTo(h.x + d, h.y + d * 0.85, h.x + d, h.y + d / 2);
+            ctx.quadraticCurveTo(h.x + d, h.y, h.x + d / 2, h.y);
+            ctx.quadraticCurveTo(h.x, h.y, h.x, h.y + d / 4);
+            ctx.closePath();
+            ctx.fill();
+            ctx.restore();
+        }
+
         requestAnimationFrame(animate);
     }
     animate();
