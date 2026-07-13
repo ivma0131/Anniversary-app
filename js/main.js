@@ -9,7 +9,7 @@ const DATA = {
             title: "First Day at USC (HSF Program)",
             excerpt: "We both flew out from our hometowns—El Paso and Northern Virginia—and our paths crossed under the California sun.",
             description: "It was a warm summer day at the University of Southern California for the HSF program. Out of hundreds of students, we somehow found ourselves talking, and by the end of the program, we knew this was something incredibly special. It felt like the universe aligned perfectly.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ff8fa3'%3E🌟 Meeting at USC HSF 🌟%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/1.jpg"
         },
         {
             id: 2,
@@ -17,7 +17,7 @@ const DATA = {
             title: "Started Dating (Long Distance)",
             excerpt: "We officially made it official, starting our long-distance chapter.",
             description: "Even with 1,600 miles separating El Paso and Northern Virginia, we decided to embark on this journey together. We officially started dating, choosing love over distance.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ffb5a7'%3E❤️ Official Dating Day ❤️%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/2.jpg"
         },
         {
             id: 3,
@@ -25,7 +25,7 @@ const DATA = {
             title: "Prom in El Paso & Meeting the Family",
             excerpt: "You visited El Paso for the first time to go to my prom and meet my family.",
             description: "You flew all the way to El Paso to be my prom date. You got to meet my family for the first time, and sharing that milestone together made us feel closer than ever.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23f3d060'%3E💃 High School Prom 🕺%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/3.jpg"
         },
         {
             id: 4,
@@ -33,7 +33,7 @@ const DATA = {
             title: "College Era Begins",
             excerpt: "You started at Pomona College in California, and I started at UT Austin.",
             description: "A new chapter for both of us! You went to California to study at Pomona College, while I stayed in Texas to attend UT Austin. Two new pathways, but our hearts remained locked.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ff8fa3'%3E🎓 College Journey Starts 🎓%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: ["assets/4.1.jpg", "assets/4.2.jpg"]
         },
         {
             id: 5,
@@ -41,7 +41,7 @@ const DATA = {
             title: "First Time in D.C. & Virginia",
             excerpt: "Visiting your family and exploring Washington D.C. for the first time.",
             description: "I took my first flight to Virginia to visit you and meet your family. We walked through Washington D.C., saw where you grew up, and it was absolutely beautiful.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ffb5a7'%3E🏛️ Exploring Washington D.C. 🏛️%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/5.jpg"
         },
         {
             id: 6,
@@ -49,7 +49,7 @@ const DATA = {
             title: "Back in El Paso Desert",
             excerpt: "You returned to El Paso for a summer reunion.",
             description: "You came back to visit me in El Paso. Getting to share my hometown with you again and spend warm summer days together was wonderful.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23f3d060'%3E🏜️ Summer Reunion in El Paso 🏜️%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/6.jpg"
         },
         {
             id: 7,
@@ -57,7 +57,7 @@ const DATA = {
             title: "The Dorm Move-In Surprise",
             excerpt: "Surprising you at Pomona and helping you move into your new dorm.",
             description: "I was in California for a conference, and realized my flight left the same day you arrived to move into college. I traveled from LA to Pomona to surprise you, carried heavy boxes up the dorm stairs, and spent a few precious hours by your side.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ff8fa3'%3E📦 Pomona Move-in Surprise! 📦%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/7.jpg"
         },
         {
             id: 8,
@@ -65,7 +65,7 @@ const DATA = {
             title: "Autumn in Pomona College",
             excerpt: "A cozy campus visit to catch up on life.",
             description: "I flew to California to see you at Pomona. We spent our time walking around campus, getting away from classes, and talking about everything face-to-face.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ffb5a7'%3E🍂 Cozy Autumn Walks 🍂%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/8.jpg"
         },
         {
             id: 9,
@@ -73,7 +73,7 @@ const DATA = {
             title: "Austin Airport Layover",
             excerpt: "Catching you during a brief layover in Austin.",
             description: "You had a layover at the Austin airport, so I rushed over to see you. We only had a few hours, but sitting in the terminal eating food and laughing together was the highlight of my winter.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23f3d060'%3E✈️ Airport Layover Date ✈️%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/9.jpg"
         },
         {
             id: 10,
@@ -81,7 +81,7 @@ const DATA = {
             title: "Spontaneous Disneyland Magic",
             excerpt: "A spontaneous trip to the happiest place on earth.",
             description: "While visiting you in California, we spontaneously decided to buy tickets and go to Disneyland! We ran around the park, ate snacks, and laughed all day.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ff8fa3'%3E🏰 Spontaneous Disneyland 🏰%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/10.jpg"
         },
         {
             id: 11,
@@ -89,7 +89,7 @@ const DATA = {
             title: "First Time in Austin",
             excerpt: "You came to visit me at college for the first time.",
             description: "You flew out to Austin, Texas! I was so excited to show you my campus at UT Austin, take you to my favorite local spots, and share my college life with you.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ffb5a7'%3E🤘 Welcome to Austin, Mimi! 🤘%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/11.jpg"
         },
         {
             id: 12,
@@ -97,7 +97,7 @@ const DATA = {
             title: "Austin Visit, Part 2",
             excerpt: "Visiting Austin again for more cozy memories.",
             description: "You returned to Austin in November. We spent a relaxing, loving trip together, enjoying the city and building our college routine.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23f3d060'%3E💖 Austin Cozy Fall Memories 💖%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/12.jpg"
         },
         {
             id: 13,
@@ -105,7 +105,7 @@ const DATA = {
             title: "Winter Virginia Trip",
             excerpt: "Spending the start of the year in Virginia.",
             description: "I flew to Virginia to visit you and your family again. Starting the new year together made me so excited for our future.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ff8fa3'%3E❄️ Starting the Year in VA ❄️%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/13.jpg"
         },
         {
             id: 14,
@@ -113,7 +113,7 @@ const DATA = {
             title: "Lou's 5th Birthday in Virginia",
             excerpt: "Celebrating your little sister turning 5 years old.",
             description: "I flew to Virginia to celebrate your little sister Lou turning 5. Getting to hang out with you and your family, and celebrate Lou made me feel so welcomed and happy to be by your side.",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23ffb5a7'%3E🎂 Lou's 5th Birthday Bash! 🎂%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: "assets/14.jpg"
         },
         {
             id: 15,
@@ -121,7 +121,7 @@ const DATA = {
             title: "UMich Research Visit (Today!)",
             excerpt: "Visiting you, Mimi, at UMich while you do summer research.",
             description: "This is where we are right now! I am visiting you, Mimi, at UMich where you are doing your research. I am presenting this website to you right now as a symbol of our journey, my honesty, and my promise to always put in the effort to grow with you. I love you!",
-            image: "data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width%3D'600' height%3D'400' viewBox%3D'0%200%20600%20400'%3E%3Crect width%3D'100%25' height%3D'100%25' fill%3D'%23110b2a'%2F%3E%3Ctext x%3D'50%25' y%3D'50%25' dominant-baseline%3D'middle' text-anchor%3D'middle' font-family%3D'sans-serif' font-size%3D'20' fill%3D'%23f3d060'%3E💛 UMich Ann Arbor Today 💛%3C%2Ftext%3E%3C%2Fsvg%3E"
+            image: null
         }
     ],
     commitments: [
@@ -324,11 +324,40 @@ function openDetailModal(title, text, imgSrc) {
     modalBody.className = 'modal-body';
 
     if (imgSrc) {
-        const img = document.createElement('img');
-        img.className = 'modal-img';
-        img.src = imgSrc;
-        img.alt = title;
-        modalBody.appendChild(img);
+        if (Array.isArray(imgSrc)) {
+            const imgContainer = document.createElement('div');
+            imgContainer.className = 'modal-img-container-split';
+            imgSrc.forEach(src => {
+                const img = document.createElement('img');
+                img.className = 'modal-img-split';
+                img.src = src;
+                img.alt = title;
+                imgContainer.appendChild(img);
+            });
+            modalBody.appendChild(imgContainer);
+        } else {
+            const img = document.createElement('img');
+            img.className = 'modal-img';
+            img.src = imgSrc;
+            img.alt = title;
+            modalBody.appendChild(img);
+        }
+    } else {
+        // Cute placeholder for blank / future memories
+        const placeholder = document.createElement('div');
+        placeholder.className = 'modal-img-placeholder';
+        placeholder.innerHTML = `
+            <div class="heart-pulse-container" style="transform: scale(0.85); margin: 1rem auto 1.5rem auto; width: 40px; height: 40px;">
+                <svg class="heart-svg" viewBox="0 0 32 29.6" style="fill: var(--color-accent); width: 40px; height: 40px;">
+                    <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                </svg>
+            </div>
+            <p style="font-size: 0.95rem; color: var(--color-text-muted); font-style: italic; margin-bottom: 1.5rem;">
+                Memory in the making... ✨
+            </p>
+        `;
+        modalBody.appendChild(placeholder);
     }
 
     const modalTitle = document.createElement('h3');

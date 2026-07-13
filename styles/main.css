@@ -1373,6 +1373,36 @@ body {
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+.modal-img-container-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.2rem;
+    margin-bottom: 1.8rem;
+}
+
+.modal-img-split {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.modal-img-split:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 600px) {
+    .modal-img-container-split {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+    .modal-img-split {
+        height: 180px;
+    }
+}
+
 .modal-title {
     font-family: var(--font-serif);
     font-size: 1.8rem;
