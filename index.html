@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story - 4 Year Anniversary</title>
+    <!-- Google Fonts for premium typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Clickjacking & Basic CSP Meta Tags -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob: data:; script-src 'self'; frame-ancestors 'none';">
+    <link rel="stylesheet" href="styles/main.css?v=4">
+</head>
+<body>
+
+    <!-- 1. The Welcome Portal (Memory Lock) -->
+    <div id="welcome-portal" class="screen active">
+        <div class="portal-card glass">
+            <div class="heart-pulse-container">
+                <svg class="heart-svg" viewBox="0 0 32 29.6">
+                    <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,21.2
+                    c6.1-9.3,16-12.1,16-21.2C32,3.8,28.2,0,23.6,0z"/>
+                </svg>
+            </div>
+            <h1>Our Journey</h1>
+            <p>To unlock our memories, please enter the special word below:</p>
+            <div class="input-group">
+                <input type="text" id="secret-key" placeholder="Enter secret word..." autocomplete="off">
+                <button id="unlock-btn">Unlock</button>
+            </div>
+            <div id="hint-container" class="hidden">
+                <p id="welcome-error" class="error-text"></p>
+                <p id="welcome-hint" class="hint-text"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Main App Content (Hidden initially) -->
+    <div id="main-app" class="screen">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar glass">
+            <div class="logo">
+                <h2>Two Paths, One Story</h2>
+            </div>
+            <ul class="nav-links">
+                <li class="nav-item active" data-target="timeline-section">Our Timeline</li>
+                <li class="nav-item" data-target="map-section">Origins Map</li>
+                <li class="nav-item" data-target="vulnerability-section">Growing Together</li>
+                <li class="nav-item" data-target="music-section">Our Soundtrack</li>
+                <li class="nav-item" data-target="lanterns-section">Sky of Promises</li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Panel -->
+        <main class="content-panel">
+            <!-- Timeline Section -->
+            <section id="timeline-section" class="app-section active">
+                <div class="section-header">
+                    <h1>Our Timeline</h1>
+                    <p>Revisiting the milestones of our 4 years together.</p>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    <div id="timeline-nodes-container">
+                        <!-- Nodes injected dynamically via Javascript for safety -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Origins Map Section -->
+            <section id="map-section" class="app-section">
+                <div class="section-header">
+                    <h1>Two Paths, One Destination</h1>
+                    <p>Trace the journey of how you, a Salvadoran girl from Northern Virginia, and I, a Texan boy from El Paso, met at USC.</p>
+                </div>
+                <div class="map-container glass">
+                    <canvas id="origins-map-canvas"></canvas>
+                    <div id="map-nodes-container">
+                        <!-- Interactive buttons placed on top of the canvas -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Vulnerability Section -->
+            <section id="vulnerability-section" class="app-section">
+                <div class="section-header">
+                    <h1>Growing Together</h1>
+                    <p>Honesty, reflection, and the effort I commit to building our future.</p>
+                </div>
+                <div class="letters-board">
+                    <div class="letter-card glass active" id="letter-1">
+                        <h3>My Reflection</h3>
+                        <p class="handwritten">To my favorite person, taking this time to acknowledge where I've fallen short is important to me because I want to show you my active effort. I am committed to working on my transparency, being more supportive, and communicating better every day. Thank you for your patience and for celebrating our meeting anniversary with me.</p>
+                    </div>
+                    <div class="habits-container glass">
+                        <h3>My Commitments to Us</h3>
+                        <ul id="commitments-list">
+                            <!-- Injected safely via JS -->
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Music Section -->
+            <section id="music-section" class="app-section">
+                <div class="section-header">
+                    <h1>Our Soundtrack</h1>
+                    <p>Play the melodies that define our history.</p>
+                </div>
+                <div class="music-player-container glass">
+                    <div class="player-controls">
+                        <button id="prev-track-btn" class="player-btn">⏮</button>
+                        <button id="play-pause-btn" class="player-btn play">▶</button>
+                        <button id="next-track-btn" class="player-btn">⏭</button>
+                        <div class="track-info">
+                            <span id="track-title">Loading track...</span>
+                        </div>
+                    </div>
+                    <div class="visualizer-container">
+                        <canvas id="music-visualizer-canvas"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Lanterns Section -->
+            <section id="lanterns-section" class="app-section">
+                <div class="section-header">
+                    <h1>Sky of Promises</h1>
+                    <p>Add your own wishes or release a new promise lantern to float into our future night sky.</p>
+                </div>
+                <div class="lanterns-sky-container">
+                    <canvas id="lanterns-canvas"></canvas>
+                    <div class="lantern-input-panel glass">
+                        <input type="text" id="lantern-wish-input" placeholder="Write a promise or wish..." maxlength="100">
+                        <button id="launch-lantern-btn">Launch Lantern</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Custom Modal for Details -->
+    <div id="detail-modal" class="modal hidden">
+        <div class="modal-content glass">
+            <span class="close-modal-btn">&times;</span>
+            <div id="modal-body-content">
+                <!-- Content dynamically injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js?v=5"></script>
+    <script src="js/map.js?v=5"></script>
+    <script src="js/canvas.js?v=5"></script>
+</body>
+</html>
