@@ -191,7 +191,7 @@ window.initLanternsSky = function() {
             const dist = Math.hypot(dx, dy);
             if (dist < 130) {
                 const force = (130 - dist) / 130; // Closer is stronger
-                l.x += (dx / dist) * force * 2.2;
+                l.x += (dx / dist) * force * 0.8;
             }
 
             // Slow rising float
